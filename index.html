@@ -111,8 +111,20 @@
             <button class="close" onclick="closeAccess()">&times;</button>
             <h2 id="modal-title">Welcome</h2>
             <p id="modal-description">Your healing journey starts here.</p>
+            <form id="auth-form">
+                <label for="auth-email">Email address</label>
+                <input type="email" id="auth-email" placeholder="you@example.com" autocomplete="email" required>
+                <label for="auth-password">Password</label>
+                <input type="password" id="auth-password" placeholder="At least 8 characters" minlength="8"
+                    autocomplete="current-password" required>
+                <p id="auth-message" role="status" aria-live="polite"></p>
+                <button type="submit" id="auth-submit" class="btn-primary full-width">Continue</button>
+            </form>
+            <p class="modal-note">Your account is private. Never share your password</p>
         </div>
     </div>
+    <script src="https://cdn.jsdeliver.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-client.js"></script>
     <script src="app.js"></script>
 </body>
 

@@ -4,22 +4,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial scale=1.0">
-    <title>HealMind AI | Dashboard</title>
+    <title>HealMind AI | Your Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
 </head>
 
-<body>
-    <header class="navbar">
-        <a href="index.html" class="logo">HealMind<span>.</span></a>
-        <button class="btn-small" id="logout">Logout</button>
-    </header>
-    <main class="intro">
-        <span class="eyebrow">YOUR PERSONAL SPACE</span>
-        <h2>Welcome to HealMind.</h2>
-        <p id="account-status">Checking your session...</p>
-        <p style="margin-top: 20px">This is the beginning of your personal healing journey</p>
-    </main>
-    <script src="https://cdn.jsdeliver.net/npm/@supabase/supabase-js@2"></script>
+<body class="dashboard-body">
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">HealMind<span>.</span></a>
+            <p class="sidebar-label">YOUR SPACE</p>
+            <nav class="side-nav">
+                <a href="#home" class="active">⌂ Dashboard</a>
+                <a href="#companion">¤ AI Companion</a>
+                <a href="#checkin">◷ Daily Check-in</a>
+                <a href="#exercises">⌖ Healing Exercises</a>
+                <a href="#journal">✏️ Journal</a>
+                <a href="#progress">📊 My Progress</a>
+            </nav>
+            <div class="sidebar-bottom">
+                <p>Take it one day at a time</p>
+                <button id="logout" class="logout-button">↪Log out</button>
+            </div>
+        </aside>
+        <main class="dashboard-main" id="home">
+            <header class="dashboard-header">
+                <div>
+                    <span class="eyebrow">YOUR PERSONAL SPACE</span>
+                    <h1 id="welcome-title">Welcome to HealMind</h1>
+                    <p id="account-status">Your journey continues here</p>
+                </div>
+                <div class="profile-circle">H</div>
+            </header>
+            <section class="welcome-banner">
+                <div>
+                    <span class="eyebrow">A GENTLE REMINDER</span>
+                    <p>
+                        Every small step matters.
+                        Be pattient with yourself and remember that your feelings deserve attention.
+                    </p>
+                    <a href="#companion" class="dashboard-primary">Talk to your AI companion →</a>
+                </div>
+                <div class="welcome-decoration">⊛</div>
+            </section>
+            <section class="checkin-section" id="checkin">
+                <div class="section-title">
+                    <div>
+                        <span class="eyebrow">DAILY REFLECTION</span>
+                        <h2>How are you feeling today?</h2>
+                    </div>
+                </div>
+                <div class="mood-grid">
+                    <button class="mood-option" data-mood="Happy"><span>😁</span>Happy</button>
+                    <button class="mood-option" data-mood="Calm"><span>😐</span>Calm</button>
+                    <button class="mood-option" data-mood="Hopeful"><span>🙃</span>Hopeful</button>
+                    <button class="mood-option" data-mood="Anxious"><span>😟</span>Anxious</button>
+                    <button class="mood-option" data-mood="Sad"><span>☹️</span>Sad</button>
+                    <button class="mood-option" data-mood="Overwhelmed"><span>🤯</span>Overwhelmed</button>
+                </div>
+                <p id="mood-feedback" aria-live="polite">Choose the feeling that describes your day. There is no right
+                    or wrong answer</p>
+            </section>
+            <section class="dashboard-section" id="companion">
+                <div class="section-title">
+                    <div>
+                        <span class="eyebrow">YOU ARE NOT ALONE</span>
+                        <h2>Your AI companion</h2>
+                    </div>
+                </div>
+                <div class="companion-card">
+                    <div class="companion-icon">💙</div>
+                    <div class="companion-content">
+                        <h3>A space where you can be heard.</h3>
+                        <p>
+                            Share what's on your mind.
+                            Explore your feelings at your own pace in a supportive, non-judgemental space.
+                        </p>
+                        <button class="dashboard-primary" id="open-chat">Start a conversation →</button>
+                    </div>
+                </div>
+            </section>
+            <section class="dashboard-section" id="exercises">
+                <div class="section-title">
+                    <div>
+                        <span class="eyebrow">YOUR RECOVERY TOOLKIT</span>
+                        <h2>Healing exercises</h2>
+                    </div>
+                </div>
+                <div class="dashboard-cards">
+                    <article class="dashboard-card">
+                        <div class="card-icon">◷</div>
+                        <h3>Grounding exercises</h3>
+                        <p>
+                            Gentle activities to help you reconnect with the present moment.
+                        </p>
+                        <button class="text-link" data-feature="grounding">Explore exercises →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">🤍</div>
+                        <h3>Self-worth and confidence</h3>
+                        <p>Reflect on your strengths and rebuild a kinder relationship with yourself.</p>
+                        <button class="text-link" data-feature="self-worth">Start reflecting →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">⌖</div>
+                        <h3>Healthy boundaries</h3>
+                        <p>Learn about personal boundaries and healthier relationships</p>
+                        <button class="text-link" data-feature="boundaries">Learn more →</button>
+                    </article>
+                </div>
+            </section>
+            <section class="dashboard-section" id="journal">
+                <div class="journal-banner">
+                    <div>
+                        <span class="eyebrow">A MOMENT FOR YOURSELF</span>
+                        <h2>Your thoughts matter</h2>
+                        <p>Sometimes writing down your feelings can help you understand them</p>
+                        <button class="dashboard-primary" id="open-journal">Open my journal →</button>
+                    </div>
+                    <div class="journal-icon">✏️</div>
+                </div>
+            </section>
+            <section class="dashboard-section" id="progress">
+                <div class="section-title">
+                    <div>
+                        <span class="eyebrow">YOUR PERSONAL JOURNEY</span>
+                        <h2>Your progress</h2>
+                    </div>
+                </div>
+                <div class="progress-card">
+                    <div class="progress-symbol">📊</div>
+                    <h3>Your journey is unique</h3>
+                    <p>There is no deadline for healing.
+                        Progress tracking will help without comparing yourself to anyone else.
+                    </p>
+                </div>
+            </section>
+            <footer class="dashboard-footer">
+                <p>HealMind AI - Healing takes time. Give yourself some.</p>
+                <a href="index.html">Home</a>
+            </footer>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="supabase-client.js"></script>
     <script src="dashboard.js"></script>
 </body>

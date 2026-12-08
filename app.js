@@ -15,17 +15,20 @@ function showAccess(type) {
         ? "Log in"
         : "Create account";
     password.autocomplete = isLogin
-        ? "Current-password"
-        : "New-password";
+        ? "current-password"
+        : "new-password";
     document.getElementById("auth-form").dataset.mode = type;
     document.getElementById("auth-message").textContent = "";
     modal.classList.remove("hidden");
 }
 function closeAccess() {
-    document.getElementById("access-modal").classList.aldd("hidden");
+    document.getElementById("access-modal").classList.add("hidden");
 }
 async function startAnonymous() {
     try {
+        if (typeof supabaseClient === "undefined") {
+            throw new Error("Authentication service failed to load. Please refresh and try again.");
+        }
         const { data, error } = await supabaseClient.auth.signInAnonymously();
         if (error) throw error;
         window.location.href = "dashboard.html";
@@ -36,7 +39,7 @@ async function startAnonymous() {
 }
 document.getElementById("auth-form").addEventListener
     (
-        "Submit",
+        "submit",
         async function (event) {
             event.preventDefault();
             const mode = this.dataset.mode;
@@ -44,12 +47,15 @@ document.getElementById("auth-form").addEventListener
             const password = document.getElementById("auth-password").value;
             const message = document.getElementById("auth-message");
             const submit = document.getElementById("auth-submit");
-            message.content = "";
+            message.textContent = "";
             submit.disabled = true;
             submit.textContent = "Please wait...";
             try {
+                if (typeof supabaseClient === "undefined") {
+                    throw new Error("Authentication service failed to load. Please refresh and try again.");
+                }
                 if (mode === "register") {
-                    const { data, error } = await supabaseClient.auth.signup({
+                    const { data, error } = await supabaseClient.auth.signUp({
                         email,
                         password,
                         options: {

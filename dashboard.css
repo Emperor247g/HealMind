@@ -412,3 +412,128 @@
         flex-direction: column;
     }
 }
+
+.survivor-welcome {
+    background: #e8efe7;
+    border: 1px solid #dce7dc;
+}
+
+.survivor-welcome h2 {
+    max-width: 620px;
+    color: #304b3c;
+    line-height: 1.35;
+}
+
+.survivor-welcome p {
+    max-width: 570px;
+    line-height: 1.8;
+}
+
+.survivor-reminder {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 22px;
+    padding: 22px;
+    background: #f1eee5;
+    border-radius: 12px;
+}
+
+.reminder-icon {
+    min-width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: white;
+    border-radius: 50%;
+    color: #52735e;
+    font-size: 25px;
+}
+
+.survivor-reminder h3 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 6px;
+    color: #405b49;
+}
+
+.survivor-reminder p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #718073;
+}
+
+.section-descriprion {
+    color: #788278;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 10px;
+    max-width: 650px;
+}
+
+.support-card {
+    padding: 35px;
+    background: #e9f0e8;
+    border-radius: 14px;
+    border: 1px solid #dce7dc;
+}
+
+.support-icon {
+    height: 55px;
+    width: 55px;
+    background: white;
+    color: #416b58;
+    border-radius: 50px;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.support-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: #405b49;
+}
+
+.support-card p {
+    color: #66776b;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+    max-width: 750px;
+}
+
+.privacy-reminder {
+    margin-top: 18px;
+    color: #778178;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.mood-option :focus-visible,
+.dashboard-primary :focus-visible,
+.text-link :focus-visible {
+    outline: 3px solid #789a80;
+    outline-offset: 3px;
+}
+
+.mood-option.selected {
+    background: #e8eee6;
+    border: 2px solid #416b58;
+}
+
+@media(max-width: 600px) {
+    .survivor-reminder {
+        align-items: flex-start;
+        padding: 17px;
+    }
+
+    .support-card {
+        padding: 23px;
+    }
+
+    .support-card h3 {
+        font-size: 21px;
+    }
+}

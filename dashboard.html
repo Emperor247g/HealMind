@@ -21,6 +21,7 @@
                 <a href="#exercises">⌖ Healing Exercises</a>
                 <a href="#journal">✏️ Journal</a>
                 <a href="#progress">📊 My Progress</a>
+                <a href="#support">💚 Support</a>
             </nav>
             <div class="sidebar-bottom">
                 <p>Take it one day at a time</p>
@@ -36,22 +37,30 @@
                 </div>
                 <div class="profile-circle">H</div>
             </header>
-            <section class="welcome-banner">
-                <div>
-                    <span class="eyebrow">A GENTLE REMINDER</span>
-                    <p>
-                        Every small step matters.
-                        Be pattient with yourself and remember that your feelings deserve attention.
-                    </p>
-                    <a href="#companion" class="dashboard-primary">Talk to your AI companion →</a>
+            <section class="welcome-banner survivor-welcome">
+                <div class="welcome-content">
+                    <span class="eyebrow">YOUR JOURNEY, YOUR PACE</span>
+                    <h2>You deserve to feel safe, heard and supported.</h2>
+                    <p>Whatever you experience, you are not defined by what happened to you. You don't have to explain
+                        your story or rush your healing.</p>
+                    <button class="dashboard-primary" id="open-chat">Talk to your AI companion →</button>
                 </div>
-                <div class="welcome-decoration">⊛</div>
+                <div class="welcome decoration">✿</div>
+            </section>
+            <section class="survivor-reminder">
+                <div class="reminder-icon">🤍</div>
+                <div>
+                    <h3>A reminder for you</h3>
+                    <p>The incident was never your fault. You deserve compassion, dignity and support.</p>
+                </div>
             </section>
             <section class="checkin-section" id="checkin">
                 <div class="section-title">
                     <div>
-                        <span class="eyebrow">DAILY REFLECTION</span>
+                        <span class="eyebrow">YOUR EMOTIONS MATTER</span>
                         <h2>How are you feeling today?</h2>
+                        <p class="section-description">Take a moment to check in with yourself. You can skip this
+                            whenever you want</p>
                     </div>
                 </div>
                 <div class="mood-grid">
@@ -61,7 +70,10 @@
                     <button class="mood-option" data-mood="Anxious"><span>😟</span>Anxious</button>
                     <button class="mood-option" data-mood="Sad"><span>☹️</span>Sad</button>
                     <button class="mood-option" data-mood="Overwhelmed"><span>🤯</span>Overwhelmed</button>
+                    <button class="mood-option" data-mood="Numb"><span>😶</span>Numb</button>
+                    <button class="mood-option" data-mood="Confused"><span>🫪</span>Confused</button>
                 </div>
+                <button id="skip-mood" class="text-link">Skip for now</button>
                 <p id="mood-feedback" aria-live="polite">Choose the feeling that describes your day. There is no right
                     or wrong answer</p>
             </section>
@@ -86,10 +98,13 @@
             </section>
             <section class="dashboard-section" id="exercises">
                 <div class="section-title">
-                    <div>
-                        <span class="eyebrow">YOUR RECOVERY TOOLKIT</span>
-                        <h2>Healing exercises</h2>
-                    </div>
+
+                    <span class="eyebrow">GENTLE RECOVERY TOOLS</span>
+                    <h2>Healing exercises</h2>
+                    <p class="section-description">
+                        Choose only what feels comfortable.
+                        You are always free to stop or skip an exercise.
+                    </p>
                 </div>
                 <div class="dashboard-cards">
                     <article class="dashboard-card">
@@ -102,17 +117,61 @@
                     </article>
                     <article class="dashboard-card">
                         <div class="card-icon">🤍</div>
-                        <h3>Self-worth and confidence</h3>
-                        <p>Reflect on your strengths and rebuild a kinder relationship with yourself.</p>
-                        <button class="text-link" data-feature="self-worth">Start reflecting →</button>
+                        <h3>Grounding and calm</h3>
+                        <p>Explore gentle techniques that help when emotions or memories feel overwhelming.</p>
+                        <button class="text-link" data-feature="grounding">Explore grounding →</button>
                     </article>
                     <article class="dashboard-card">
                         <div class="card-icon">⌖</div>
-                        <h3>Healthy boundaries</h3>
-                        <p>Learn about personal boundaries and healthier relationships</p>
-                        <button class="text-link" data-feature="boundaries">Learn more →</button>
+                        <h3>Self compassion</h3>
+                        <p>Practice treating yourself with kindness and challenging feelings of shame or blaming
+                            yourself</p>
+                        <button class="text-link" data-feature="self-compassion">Begin reflection →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">✧</div>
+                        <h3>Personal boundaries</h3>
+                        <p>Explore consent, personal boundaries and ways of rebuilding a sense of control</p>
+                        <button class="text-link" data-feature="boundaries">Explore boundaries →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">◌</div>
+                        <h3>Rebuilding confidence</h3>
+                        <p>Rediscover your strngths and recognize the qualities that make you valuable.</p>
+                        <button class="text-link" data-feature="confidence">Start exploring →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">😎</div>
+                        <h3>Understanding emotions</h3>
+                        <p>Learn about emotional reponses to difficult experiences without judging yourself</p>
+                        <button class="text-link" data-feature="emotions">Learn more →</button>
+                    </article>
+                    <article class="dashboard-card">
+                        <div class="card-icon">💜</div>
+                        <h3>Moving pace</h3>
+                        <p>Explore small, manageable ways to reconnect with everyday activities and personal interests
+                        </p>
+                        <button class="text-link" data-feature="daily-life">Explore activities →</button>
                     </article>
                 </div>
+            </section>
+            <section class="dashboard-section" id="support">
+                <div class="section-title">
+                    <span class="eyebrow">YOU DESERVE SUPPORT</span>
+                    <h2>Support beyond HealMind</h2>
+                    <p class="section-description">You don't have to navigate difficult experiences alone.</p>
+                </div>
+                <div class="support-card">
+                    <div class="support-icon">💚</div>
+                    <h3>Professional support is available</h3>
+                    <p>A qualified, trauma-informed counsellor or mental health professional can offer support tailored
+                        to your experiences and needs</p>
+                    <p>If you are in immediate danger, prioritize getting getting to a safer place and contacting
+                        emergency services or someone you trust</p>
+                    <button class="dashboard-primary" id="support-info">Explore support resources →</button>
+                </div>
+                <p class="privacy-reminder">Your story belongs to you. You decide what to share, when to share it and
+                    with whom.</p>
             </section>
             <section class="dashboard-section" id="journal">
                 <div class="journal-banner">

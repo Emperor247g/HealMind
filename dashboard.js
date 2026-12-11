@@ -25,8 +25,13 @@ document.getElementById("skip-mood").addEventListener("click", () => {
     moodOptions.forEach(item => item.classList.remove("selected"));
     moodFeedback.textContent = "That's completely okay. You don't have to share anything.";
 });
+const chatPanel = document.getElementById("chat-panel");
 document.getElementById("open-chat").addEventListener("click", () => {
-    alert("Your private journal will be developed in the next stage.");
+    chatPanel.classList.remove("hidden");
+});
+document.getElementById("close-chat").addEventListener("click", () => {
+    chatPanel.classList.add("hidden");
+
 });
 const exerciseMessages = {
     grounding: "Exploring gentle grounding techniques at your own pace.",

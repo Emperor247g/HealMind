@@ -37,7 +37,7 @@
                 </div>
                 <div class="profile-circle">H</div>
             </header>
-            <section class="welcome-banner survivor-welcome">
+            <section class="welcome-banner survivor-welcome" id="companion">
                 <div class="welcome-content">
                     <span class="eyebrow">YOUR JOURNEY, YOUR PACE</span>
                     <h2>You deserve to feel safe, heard and supported.</h2>
@@ -46,6 +46,23 @@
                     <button class="dashboard-primary" id="open-chat">Talk to your AI companion →</button>
                 </div>
                 <div class="welcome decoration">✿</div>
+            </section>
+            <section id="chat-panel" class="chat-panel hidden">
+                <div class="chat-header">
+                    <h2>HealMind AI 💙</h2>
+                    <button type="button" id="close-chat">Close</button>
+                </div>
+                <div id="chat-messages" aria-live="polite">
+                    <p class="assistant-message">
+                        Hello. I'm here to listen. You can share as much as you feel comfortable with, without any
+                        judgement.
+                    </p>
+                </div>
+                <form id="chat-form">
+                    <input type="text" id="chat-input" placeholder="Share what's on our mind..." autocomplete="off"
+                        required>
+                    <button type="submit" id="send-message">Send</button>
+                </form>
             </section>
             <section class="survivor-reminder">
                 <div class="reminder-icon">🤍</div>
@@ -77,25 +94,9 @@
                 <p id="mood-feedback" aria-live="polite">Choose the feeling that describes your day. There is no right
                     or wrong answer</p>
             </section>
-            <section class="dashboard-section" id="companion">
-                <div class="section-title">
-                    <div>
-                        <span class="eyebrow">YOU ARE NOT ALONE</span>
-                        <h2>Your AI companion</h2>
-                    </div>
-                </div>
-                <div class="companion-card">
-                    <div class="companion-icon">💙</div>
-                    <div class="companion-content">
-                        <h3>A space where you can be heard.</h3>
-                        <p>
-                            Share what's on your mind.
-                            Explore your feelings at your own pace in a supportive, non-judgemental space.
-                        </p>
-                        <button class="dashboard-primary" id="open-chat">Start a conversation →</button>
-                    </div>
-                </div>
-            </section>
+
+
+
             <section class="dashboard-section" id="exercises">
                 <div class="section-title">
 
@@ -149,7 +150,8 @@
                     <article class="dashboard-card">
                         <div class="card-icon">💜</div>
                         <h3>Moving pace</h3>
-                        <p>Explore small, manageable ways to reconnect with everyday activities and personal interests
+                        <p>Explore small, manageable ways to reconnect with everyday activities and personal
+                            interests
                         </p>
                         <button class="text-link" data-feature="daily-life">Explore activities →</button>
                     </article>
@@ -164,13 +166,15 @@
                 <div class="support-card">
                     <div class="support-icon">💚</div>
                     <h3>Professional support is available</h3>
-                    <p>A qualified, trauma-informed counsellor or mental health professional can offer support tailored
+                    <p>A qualified, trauma-informed counsellor or mental health professional can offer support
+                        tailored
                         to your experiences and needs</p>
                     <p>If you are in immediate danger, prioritize getting getting to a safer place and contacting
                         emergency services or someone you trust</p>
                     <button class="dashboard-primary" id="support-info">Explore support resources →</button>
                 </div>
-                <p class="privacy-reminder">Your story belongs to you. You decide what to share, when to share it and
+                <p class="privacy-reminder">Your story belongs to you. You decide what to share, when to share it
+                    and
                     with whom.</p>
             </section>
             <section class="dashboard-section" id="journal">
